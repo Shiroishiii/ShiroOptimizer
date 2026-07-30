@@ -1,0 +1,26 @@
+appId: com.shirooptimizer.app
+productName: Shiro Optimizer
+copyright: Copyright © 2024
+
+directories:
+  output: dist-electron
+
+files:
+  - Backend/**/*
+  - dist/**/*
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: public/favicon.svg
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  installerLanguages:
+    - pt_BR
+
+extraMetadata:
+  main: Backend/Electron/main.js
